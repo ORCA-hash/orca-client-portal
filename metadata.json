@@ -1,0 +1,6 @@
+{
+  "name": "Orca Media Client Portal",
+  "description": "A comprehensive SaaS-style client portal for Orca Media, providing clients with access to their marketing reports, invoices, project status, and an AI-powered assistant. Admins can manage clients, upload data, and view aggregated analytics.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
